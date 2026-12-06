@@ -11,15 +11,19 @@ Features --------------------------------------------------------------------
 -  Arduino display: Python sends data over serial, Arduino shows it
 
 How it works ----------------------------------------------------------------
+
 Orbital data (TLEs) from CelesTrak is propagated with the SGP4 model
 using the Skyfield library.
 
 Setup -----------------------------------------------------------------------
+
 pip install skyfield matplotlib
 python tracker.py
 
 What I'm learning -----------------------------------------------------------
+
 For now just basic python, also kudos to Eric Matthes for writing "Python crash course", great book for self-studying.
 
 Credits ---------------------------------------------------------------------
+
 Orbital data: CelesTrak. Libraries: Skyfield, Matplotlib.
